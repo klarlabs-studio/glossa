@@ -1,3 +1,3 @@
 module go.klarlabs.de/glossa/apierr
 
-go 1.26.3
+go 1.26.12
