@@ -1,6 +1,6 @@
 module go.klarlabs.de/glossa/messageformat
 
-go 1.26.5
+go 1.26.12
 
 require (
 	github.com/agentable/go-intl v0.2.17
